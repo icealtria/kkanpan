@@ -4,6 +4,8 @@ A stock ticker for Kindle e-readers, written in Rust.
 
 Renders stock data as grayscale images directly to the e-ink framebuffer via [FBInk](https://github.com/NiLuJe/FBInk). Supports A-shares, US equities, and commodities with auto-switching based on trading hours.
 
+![preview](assets/preview.jpg)
+
 ## Features
 
 - **E-ink optimized rendering** — SVG to grayscale pipeline with partial refresh (DU waveform) and analytic dirty rects to minimize flash and latency.
